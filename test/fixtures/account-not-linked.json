@@ -1,0 +1,14 @@
+{
+  "_comment": "SYNTHETIC FIXTURE — generated, not real health data",
+  "error": {
+    "code": 400,
+    "message": "The Google Account is not linked to Google Health.",
+    "status": "FAILED_PRECONDITION",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCOUNT_NOT_LINKED"
+      }
+    ]
+  }
+}

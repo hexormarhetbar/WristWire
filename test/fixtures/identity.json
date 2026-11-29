@@ -1,0 +1,6 @@
+{
+  "_comment": "SYNTHETIC FIXTURE — generated, not real health data",
+  "name": "users/me/identity",
+  "legacyUserId": "synthetic-legacy-id",
+  "healthUserId": "synthetic-health-user-id"
+}

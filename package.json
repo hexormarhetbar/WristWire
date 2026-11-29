@@ -1,0 +1,29 @@
+{
+  "name": "wristwire",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Unofficial, read-only connector for the Google Health API v4 (Fitbit and Pixel Watch data).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "auth": "tsx src/cli/auth.ts",
+    "proof": "tsx src/cli/proof.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "secret-scan": "bash scripts/secret-scan.sh"
+  },
+  "dependencies": {
+    "google-auth-library": "^11.3.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "msw": "^2.12.4",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
